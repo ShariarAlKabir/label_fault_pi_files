@@ -1,0 +1,20 @@
+{
+  "short_side": 320,
+  "windows": 3,
+  "tokens_per_window": 400,
+  "d_model": 256,
+  "backbone": "convnext_small.in12k_ft_in1k_384",
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "ckpt": "pairnet_final.zip",
+  "encoder": "pairnet_encoder.onnx",
+  "head": "pairnet_head.onnx"
+}
